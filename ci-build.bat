@@ -1,5 +1,5 @@
 @echo off
-REM Jenkins 构建脚本：跑单元测试并产出 JUnit 报告
+REM Jenkins build step: run unit tests and produce a JUnit report
 set PY=C:\Users\27291\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe
 echo [1/2] Python: %PY%
 %PY% --version
