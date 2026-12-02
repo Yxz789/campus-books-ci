@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>二手书折扣计算器</title>
+<style>
+  body { font-family: "Microsoft YaHei", sans-serif; background: #f2f5fa; margin: 0; padding: 40px; }
+  .card { width: 460px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 28px 32px;
+          box-shadow: 0 6px 24px rgba(31,39,51,.10); }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  .sub { color: #8794a8; font-size: 13px; margin-bottom: 22px; }
+  label { display: block; font-size: 14px; margin: 14px 0 6px; color: #41506b; }
+  input, select { width: 100%; height: 40px; border: 1px solid #dbe2ec; border-radius: 8px;
+                  padding: 0 12px; font-size: 14px; box-sizing: border-box; }
+  button { width: 100%; height: 44px; margin-top: 22px; border: none; border-radius: 8px;
+           background: #2f6fed; color: #fff; font-size: 15px; cursor: pointer; }
+  #result { margin-top: 18px; font-size: 16px; font-weight: 600; min-height: 22px; }
+  .ok { color: #157347; }
+  .err { color: #c0392b; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>二手书折扣计算器</h1>
+  <div class="sub">按成色与会员等级计算折后价（折后不低于 1 元）</div>
+
+  <label for="price">书价（元）</label>
+  <input id="price" type="number" placeholder="例如 100" />
+
+  <label for="condition">成色</label>
+  <select id="condition">
+    <option value="全新">全新</option>
+    <option value="九成新">九成新</option>
+    <option value="八成新">八成新</option>
+  </select>
+
+  <label for="level">会员等级（0-3）</label>
+  <select id="level">
+    <option value="0">0 级</option>
+    <option value="1">1 级</option>
+    <option value="2">2 级</option>
+    <option value="3">3 级</option>
+  </select>
+
+  <button id="calc">计算折后价</button>
+  <div id="result"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
